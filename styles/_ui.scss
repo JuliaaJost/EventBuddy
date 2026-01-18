@@ -1,0 +1,62 @@
+//Tag
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(224,75,143,0.12);
+  border: 1px solid rgba(224,75,143,0.35);
+  color: #b8326f;
+  font-size: 0.85rem;
+  margin-right: 6px;
+  margin-top: 6px;
+}
+
+//Status Bubble
+.status-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-top: 6px;
+}
+
+.status-tag--planned {
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #15803d;
+}
+
+.status-tag--completed {
+  background: rgba(100, 116, 139, 0.12);
+  border: 1px solid rgba(100, 116, 139, 0.35);
+  color: #475569;
+}
+
+//Checkbox
+.checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkbox-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 4px 2px;
+  border-radius: 8px;
+
+  &:hover {
+    background: rgba(224,75,143,0.06);
+  }
+}
+
+.checkbox-item input[type="checkbox"] {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.checkbox-item span { cursor: pointer; }

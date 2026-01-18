@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>EventBuddy</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles/main.css" />
+</head>
+
+<body>
+<!-- Header ist eine Web Component -->
+<eb-header></eb-header>
+
+
+<!-- Alle Views, es ist abber immer nur einer sichtbar -->
+<main class="layout">
+    <eb-event-list></eb-event-list>
+    <eb-event-detail hidden></eb-event-detail>
+    <eb-event-form hidden></eb-event-form>
+    <eb-tag-manager hidden></eb-tag-manager>
+</main>
+
+<!-- Einstiegspunkt -->
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

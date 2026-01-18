@@ -1,0 +1,49 @@
+//CSS Variablen definieren
+:root {
+  --font-ui: "Oswald", system-ui, Arial, sans-serif;
+  --font-brand: "Bungee", sans-serif;
+  --font-title: "Cal Sans", sans-serif;
+
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --border: #e3e6ee;
+
+  --text: #141824;
+  --muted: #667085;
+
+  --accent: #e04b8f;
+  --accent-soft: rgba(224, 75, 143, 0.14);
+
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.12);
+
+  --shadow: 0 8px 24px rgba(16, 24, 40, 0.10);
+
+  --radius-frame: 22px;
+  --radius-card: 16px;
+
+  --space-1: 8px;
+  --space-2: 12px;
+  --space-3: 18px;
+  --space-4: 24px;
+
+  --container: 1000px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--text);
+}
+
+//grauer Text
+.muted {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.bungee-regular { font-family: "Bungee", sans-serif; }
+.cal-sans-regular { font-family: "Cal Sans", sans-serif; }
