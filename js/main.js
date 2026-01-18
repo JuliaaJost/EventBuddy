@@ -8,10 +8,7 @@ import "./views/tag-manager-view.js";
 import { model } from "./model/model.js";
 import { controller } from "./controller.js";
 
-/**
- * Lädt data.json und überschreibt die Model-Daten.
- * (model.js bleibt unverändert)
- */
+//JSON laden
 async function loadDataIntoModel() {
     const res = await fetch("./data.json"); // <- data.json liegt neben index.html
     if (!res.ok) throw new Error("Konnte data.json nicht laden: HTTP " + res.status);
